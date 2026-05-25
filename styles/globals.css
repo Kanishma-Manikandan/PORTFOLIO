@@ -1,0 +1,48 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --text:#e6eef6;
+  --muted:#9fb0c6;
+  --accent:#4f46e5;
+}
+html,body,#__next{height:100%;}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:var(--text);}
+.container{max-width:900px;margin:40px auto;padding:24px}
+.hero{text-align:center;margin-bottom:28px}
+.hero h1{margin:0;font-size:28px}
+.title{color:var(--muted);margin:6px 0}
+.about, .skills, .projects, .contact{background:var(--card);padding:18px;border-radius:8px;margin-bottom:18px}
+.skills ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.skills li{background:#0d1a2b;padding:8px 12px;border-radius:6px;color:var(--muted)}
+.project{padding:12px;border-radius:6px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+.project h3{margin:0}
+.project .summary{color:var(--muted)}
+a{color:var(--accent)}
+
+/* Header / Navigation */
+header .container {padding: 0;}
+header div {color:var(--text)}
+nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:6px}
+nav a:hover{color:var(--text);background:rgba(255,255,255,0.02)}
+
+/* Hero */
+.hero{padding:28px 18px;background:linear-gradient(180deg, rgba(79,70,229,0.06), transparent);border-radius:8px}
+.hero h1{font-size:32px;letter-spacing:0.6px}
+
+/* Projects list and details */
+.projects-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.project{padding:16px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);box-shadow:0 2px 8px rgba(2,6,23,0.6)}
+.project img{width:100%;height:auto;border-radius:6px;margin:8px 0}
+.projects h2{margin-top:0}
+
+article h1{margin-top:0}
+article section{margin-bottom:16px}
+
+/* Footer */
+footer{border-top:1px solid rgba(255,255,255,0.03)}
+
+@media (max-width:600px){
+  .container{padding:16px}
+  .hero h1{font-size:22px}
+  nav a{padding:6px}
+}
